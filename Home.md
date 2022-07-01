@@ -16,15 +16,16 @@ Welcome to the 23-yangdl-chengsq wiki!
 + 编译器pycharm
 
 ## Python环境下OpenCV的配置说明
+
 ### Python安装
 [python下载链接（windows）](http://www.python.org/downloads/windows/)
 
 安装完成后win+r，输入Python确认，如果安装成功会显示Python版本信息，如下图!
 ![image](https://github.com/QAQDaisy/Daisy-s/blob/main/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20220629221309.jpg)
 
----
 ### pycharm安装
 [pycharm下载链接](https://www.jetbrains.com/pycharm/download/#section=windows)
+
 #### 配置pycharm
 * 首次使用会弹出以下窗口
 ![image](https://github.com/QAQDaisy/Daisy-s/blob/main/%E5%B1%8F%E5%B9%95%E6%88%AA%E5%9B%BE%202022-06-30%20095733.png)
